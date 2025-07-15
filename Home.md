@@ -9,3 +9,8 @@ Features:
 - evtl. Steuerung vom Auto über Kontroller 
 - Verbindung mit Wlan
 -  
+
+Aufgaben: 
+- Code Richtlinien festlegen 
+- Repo testen -> commit, branch erstellen etc.. 
+
