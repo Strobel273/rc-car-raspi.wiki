@@ -8,7 +8,8 @@ Features:
 - Auto steuern über Sprache 
 - evtl. Steuerung vom Auto über Kontroller 
 - Verbindung mit Wlan
--  
+- Blickrichtung der Kamera, mittels Handy-Gyrosensor ändern.
+- Roboterhund-Modus: Lebendige Bewegungen, Reaktion auf Handzeichen und Sprache, Töne abspielen, etc... .
 
 Aufgaben: 
 - Code Richtlinien festlegen 
