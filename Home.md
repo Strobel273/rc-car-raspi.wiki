@@ -10,6 +10,7 @@ Features:
 - Verbindung mit Wlan
 - Blickrichtung der Kamera, mittels Handy-Gyrosensor ändern.
 - Roboterhund-Modus: Lebendige Bewegungen, Reaktion auf Handzeichen und Sprache, Töne abspielen, etc... .
+- Foto mit der Kamera mittels Handbewegung oder Sprachbefehl aufnehmen und auf dem Handy speichern.
 
 Aufgaben: 
 - Code Richtlinien festlegen 
