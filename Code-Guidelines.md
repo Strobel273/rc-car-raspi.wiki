@@ -1,0 +1,33 @@
+## Namenskonventionen
+- **Klassen und Methoden:** PascalCase, z.B. `ClassName`
+- **Interfaces:** IPascalCase, z.B. `IClassName`
+- **Variablen und Felder:** camelCase, z.B. `testVariable`
+
+## Formatierung
+- **Einrücken:** 4 Leerzeichen = 1 Tab
+
+## Lesbarkeit
+- **Sprechende Namen:** Selbsterklärende Variablen-und Klassennamen. Nicht `Name`, sondern `GetNameFromUser`
+- **Schachtelung:** Versuchen, die Schachtelung so gering wie möglich zu halten
+- **Leerzeile:** Trennung zwischen logischen Codeblöcken
+
+## Struktur
+- **Eine Aufgabe pro Methode:** Jede Methode hat genau eine Aufgabe
+- **Zugriffsmodifizierer:** Immer explizit setzen (private, public, etc.)
+
+## Kommentare
+- **Erklärung:** Nicht **wie** etwas gemacht wird, sondern **warum** es so gemacht wird. Dabei sollten sie klar, prägnant und in ganzen Sätzen formuliert sein
+- **Offensichtliches vermeiden:** z.B. `//add 1 to counter` bei `counter++`
+- **Bei Methoden und Klassen:** Verwendung von XML-Dokumentation, Beispiel:
+```
+        /// <summary>
+        /// Adds two integers and returns the result.
+        /// </summary>
+        /// <param name="a">The first integer to add.</param>
+        /// <param name="b">The second integer to add.</param>
+        /// <returns>The sum of the two integers.</returns>
+        public int Add(int a, int b)
+        {
+            return a + b;
+        }
+```
