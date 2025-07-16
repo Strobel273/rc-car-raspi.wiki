@@ -13,6 +13,5 @@ Features:
 - Foto mit der Kamera mittels Handbewegung oder Sprachbefehl aufnehmen und auf dem Handy speichern.
 
 Aufgaben: 
-- Code Richtlinien festlegen 
 - Repo testen -> commit, branch erstellen etc.. 
 
