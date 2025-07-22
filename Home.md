@@ -13,6 +13,6 @@
 - RasPi Code in C#
 - App/Ui Design in .net Maui
 
-<img width="2372" height="436" alt="image" src="https://github.com/user-attachments/assets/8635b4ca-41d2-49d8-863a-0e8b62140e37" />
+<img width="2372" height="220" alt="image" src="https://github.com/user-attachments/assets/8635b4ca-41d2-49d8-863a-0e8b62140e37" />
 
 
