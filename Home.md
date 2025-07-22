@@ -20,5 +20,6 @@
 # Teambesprechungen
 * Dailies alle 2-3 Tage in den Pause zwischen/nach Vorlesungen
 * Weitere Besprechungen von daheim über Discord
+* Sprintplaning vor der Sprintabgabe 
 
 
