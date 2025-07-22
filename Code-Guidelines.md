@@ -38,4 +38,4 @@
 
 ## Bughandling
 - **Issue erstellen:** Beschreibung soll das beobachtete, sowie das erwartete Verhalten enthalten
-- **Label hinzufügen:** Passendes Label zu Issue hinzufügen
+- **Label hinzufügen:** Passendes Label zum Issue hinzufügen
