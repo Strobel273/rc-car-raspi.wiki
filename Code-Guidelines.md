@@ -31,3 +31,7 @@
             return a + b;
         }
 ```
+
+## Versionsverwaltung
+- **Feature-Branches:** Für jede neue Funktion oder Änderung wird ein separater Feature-Branch erstellt. Der Branch-Name sollte das zu lösende Feature oder Problem beschreiben, z. B. `feature/camera-tilt` oder `bugfix/app-does-not-start`
+- **Nicht auf Main mergen:** PR ist immer nötig
