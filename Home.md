@@ -1,7 +1,4 @@
-- Auto mit Motor, Lenkung, Kamera, externe Kamera, evtl. Sensoren für Abstand
-- RasPy oder Arduino
-
-Features:
+# Features
 - Auto steuern über App -> UI (Geschwindigkeit, Steuerknöpfe), Kamera Anzeige zum steuern, 
 - Selbstfahrmöglichkeit des Autos 
 - Erkennung von Zeichen über einfach KI 
@@ -12,6 +9,10 @@ Features:
 - Roboterhund-Modus: Lebendige Bewegungen, Reaktion auf Handzeichen und Sprache, Töne abspielen, etc... .
 - Foto mit der Kamera mittels Handbewegung oder Sprachbefehl aufnehmen und auf dem Handy speichern.
 
-Aufgaben: 
-- Repo testen -> commit, branch erstellen etc.. 
+# Architektur
+- RasPi Code in C#
+- App/Ui Design in .net Maui
+
+<img width="1664" height="1746" alt="image" src="https://github.com/user-attachments/assets/061bf1eb-c3ba-441a-98e6-4cf18770d01a" />
+
 
