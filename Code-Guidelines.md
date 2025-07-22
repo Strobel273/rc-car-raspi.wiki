@@ -35,3 +35,7 @@
 ## Versionsverwaltung
 - **Feature-Branches:** Für jede neue Funktion oder Änderung wird ein separater Feature-Branch erstellt. Der Branch-Name sollte das zu lösende Feature oder Problem beschreiben, z. B. `feature/camera-tilt` oder `bugfix/app-does-not-start`
 - **Nicht auf Main mergen:** PRs sind immer mit mindestens einem Reviewer notwendig
+
+## Bughandling
+- **Issue erstellen:** Beschreibung soll das beobachtete, sowie das erwartete Verhalten enthalten
+- **Label hinzufügen:** Passendes Label zu Issue hinzufügen
