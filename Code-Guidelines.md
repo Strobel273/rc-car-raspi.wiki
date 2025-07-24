@@ -19,7 +19,7 @@
 - **Erklärung:** Nicht **wie** etwas gemacht wird, sondern **warum** es so gemacht wird. Dabei sollten sie klar, prägnant und in ganzen Sätzen formuliert sein
 - **Offensichtliches vermeiden:** z.B. `//add 1 to counter` bei `counter++`
 - **Bei Methoden:** Verwendung von XML-Dokumentation. <br>
-Summary, param und returns nur erforderlich, wenn die Funktion nicht selbsterklärend ist oder Übergabeparameter bestimmte Wertebereiche erfordern.<br>
+Summary, param und returns sind nur erforderlich, wenn die Funktion nicht selbsterklärend ist oder Übergabeparameter bestimmte Wertebereiche erfordern.<br>
 Beispiel:
 ```
         /// <summary>
