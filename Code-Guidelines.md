@@ -18,7 +18,9 @@
 ## Kommentare
 - **Erklärung:** Nicht **wie** etwas gemacht wird, sondern **warum** es so gemacht wird. Dabei sollten sie klar, prägnant und in ganzen Sätzen formuliert sein
 - **Offensichtliches vermeiden:** z.B. `//add 1 to counter` bei `counter++`
-- **Bei Methoden und Klassen:** Verwendung von XML-Dokumentation, Beispiel:
+- **Bei Methoden:** Verwendung von XML-Dokumentation. <br>
+Summary, param und returns nur erforderlich, wenn die Funktion nicht selbsterklärend ist oder Übergabeparameter bestimmte Wertebereiche erfordern.<br>
+Beispiel:
 ```
         /// <summary>
         /// Adds two integers and returns the result.
