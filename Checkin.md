@@ -43,6 +43,3 @@ Starte das Steuerungs-Skript:
 
     sudo python3 main.py
 
-
-
-### Fertig! Das RC-Car kann jetzt über den Raspberry Pi gesteuert werden.
