@@ -8,7 +8,6 @@ Diese Anleitung beschreibt, wie du dich als Tester auf dem Raspberry Pi anmeldes
 
 Beim Start des RaspberryPi eingeben:
 
-
 Anmeldedaten:  
 - **Benutzername:** tester  
 - **Passwort:** 123456
@@ -35,6 +34,10 @@ Um die Verbindung zu prüfen:
 
 ### 3. Projekt starten (RC-Car steuern)
 
+Hole den neusten Stand vom Repository:
+
+    git pull
+
 Wechsle in den Projektordner:
 
     cd rc-car-raspi/rc-car-raspi/
@@ -42,4 +45,3 @@ Wechsle in den Projektordner:
 Starte das Steuerungs-Skript:
 
     sudo python3 main.py
-
