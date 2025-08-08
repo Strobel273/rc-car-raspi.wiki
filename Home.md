@@ -21,4 +21,4 @@
 * Sprintplaning vor der Sprintabgabe 
 
 # UI-Design
-`https://www.figma.com/design/DzFFayBa6wYZt8ozsoJbrR/RC-Car-App?node-id=0-1&p=f&t=ooekz9xtCyAKE7Nv-0`
+[Figma](https://www.figma.com/design/DzFFayBa6wYZt8ozsoJbrR/RC-Car-App?node-id=0-1&p=f&t=ooekz9xtCyAKE7Nv-0)
