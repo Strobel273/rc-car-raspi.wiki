@@ -12,6 +12,7 @@
 * evtl. RasPi Libraries
 * App/Ui Design in .net Maui
 * Rc-Car mit Sensoren, Kamera, Lautsprecher, Motor/Lenkung 
+* JSON Format für Kommunikation von App -> Car:`{"speed": "<-100 - 100>", "steering": "<0 - 100>", "pan": "<0 - 100>", "tilt": "<0 - 100>"}`
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/8635b4ca-41d2-49d8-863a-0e8b62140e37" />
 
