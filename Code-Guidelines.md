@@ -22,6 +22,7 @@
 Summary, param und returns sind nur erforderlich, wenn die Funktion nicht selbsterklärend ist oder Übergabeparameter bestimmte Wertebereiche erfordern.<br>
 Beispiel:
 ```
+C#
         /// <summary>
         /// Adds two integers and returns the result.
         /// </summary>
@@ -32,6 +33,21 @@ Beispiel:
         {
             return a + b;
         }
+
+Python
+    def add(a: int, b: int) -> int:
+        """
+        Adds two integers and returns the result.
+
+        :param a: The first integer to add.
+        :type a: int
+        :param b: The second integer to add.
+        :type b: int
+        :return: The sum of the two integers.
+        :rtype: int
+        """
+        return a + b
+
 ```
 
 ## Versionsverwaltung
