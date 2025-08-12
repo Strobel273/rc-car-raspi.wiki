@@ -4,5 +4,5 @@
 # App APK (temp)
 https://drive.google.com/file/d/1uv23nqly4-nwcfLflsHAuyeVnb8-DV3Q/view?usp=drive_link
 
-## Command for building APK
+## Command for building APK file
 `dotnet publish -f net9.0-android -c Release`
