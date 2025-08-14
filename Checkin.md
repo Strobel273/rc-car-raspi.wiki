@@ -62,3 +62,15 @@ dotnet workload install maui
 - iOS Emulator (Xcode)
 
 ### Projekt starten
+
+- Maui App Projekt clonen
+```
+git clone https://github.com/Disturbtion273/rc-car-maui-app.git
+```
+- Auf Rider Terminal:
+```
+dotnet restore
+dotnet build
+```
+- Unter Run/Debug Configurations das richtige MAUI-Ziel auswählen:
+> Entweder iOS oder Android Emulator einrichten
