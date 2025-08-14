@@ -3,20 +3,9 @@
 Diese Anleitung beschreibt, wie du dich als Tester auf dem Raspberry Pi anmeldest, dich bei Bedarf mit einem neuen WLAN verbindest und das RC-Car steuerst.
 
 ---
+### 1. Mit neuem WLAN verbinden (falls nötig)
 
-### 1. Als Tester anmelden
-
-Beim Start des RaspberryPi eingeben:
-
-Anmeldedaten:  
-- **Benutzername:** tester  
-- **Passwort:** 123456
-
----
-
-### 2. Mit neuem WLAN verbinden (falls nötig)
-
-Falls der Raspberry Pi noch nicht mit deinem WLAN verbunden ist, kannst du es so einstellen:
+Befindet sich der Raspberrypi nicht an der DHBW, sollte die WLAN-Verbindung wie folgt eingerichtet werden:
 
     sudo raspi-config
 
@@ -29,10 +18,29 @@ Falls der Raspberry Pi noch nicht mit deinem WLAN verbunden ist, kannst du es so
 Um die Verbindung zu prüfen:
 
     ping raspberrypi.local
+---
+
+### 2. Verbindung mit dem RaspberryPi über SSH aufbauen
+Auf dem eigenen Rechner ein Terminal oder die Eingabeaufforderung öffnen und folgenden Befehl eingeben:
+
+    ssh tester@raspberrypi.local
+---
+
+### 3. Als Tester anmelden
+
+Beim Start des RaspberryPi eingeben:
+
+Anmeldedaten:  
+- **Benutzername:** tester  
+- **Passwort:** 123456
 
 ---
 
-### 3. Projekt starten (RC-Car steuern)
+### 4. Projekt starten (RC-Car steuern)
+
+In das Repo navigieren:
+
+    cd repos/rc-car-raspi/
 
 Hole den neusten Stand vom Repository:
 
@@ -40,11 +48,15 @@ Hole den neusten Stand vom Repository:
 
 Wechsle in den Projektordner:
 
-    cd rc-car-raspi/rc-car-raspi/
+    cd rc-car-raspi/
 
 Starte das Steuerungs-Skript:
 
     sudo python3 main.py
+
+Falls beim Start ein Fehler aufgrund fehlender Bibliotheken auftritt, führe folgenden Befehl aus und versuche es erneut:
+
+    sudo python3 setup.py
 
 ## RC-Car App
 
