@@ -47,3 +47,11 @@ Starte das Steuerungs-Skript:
     sudo python3 main.py
 
 ## RC-Car App
+
+### Voraussetzungen
+
+- .NET SDK 9
+- Android SDK (Android Studio oder Command Line)
+- iOS Emulator (Xcode)
+
+### Projekt starten
