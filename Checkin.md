@@ -73,4 +73,4 @@ dotnet restore
 dotnet build
 ```
 - Unter Run/Debug Configurations das richtige MAUI-Ziel auswählen:
-> Entweder iOS oder Android Emulator einrichten
+- Entweder iOS oder Android Emulator einrichten und Run klicken
