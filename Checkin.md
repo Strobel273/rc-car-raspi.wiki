@@ -51,9 +51,13 @@ Starte das Steuerungs-Skript:
 ### Voraussetzungen
 
 - .NET SDK 9
-`donet --version`
+`
+donet --version
+`
 - MAUI workload
-`dotnet workload install maui`
+`
+dotnet workload install maui
+`
 - Android SDK (Android Studio oder Command Line)
 - iOS Emulator (Xcode)
 
