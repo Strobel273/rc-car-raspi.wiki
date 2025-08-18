@@ -5,7 +5,6 @@
 * Auto steuern über Sprache 
 * evtl. Steuerung vom Auto über Kontroller 
 * Verbindung mit Wlan
-* Blickrichtung der Kamera, mittels Handy-Gyrosensor ändern.
 
 # Architektur
 * RasPi Code in C#
