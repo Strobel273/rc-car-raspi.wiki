@@ -14,6 +14,9 @@
 * JSON Format für Kommunikation von App -> Car:
 > `{"speed": "<-100 - 100>", "steering": "<0 - 100>", "pan": "<-1 | 0 | 1>", "tilt": "<-1 | 0 | 1>", "panSpeed": <0 - 100>, "tiltSpeed": <0 - 100>}`
 
+pan -> camera horizontal
+tilt -> camera vertical
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/8635b4ca-41d2-49d8-863a-0e8b62140e37" />
 
 # Teambesprechungen
