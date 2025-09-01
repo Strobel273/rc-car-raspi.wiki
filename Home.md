@@ -17,6 +17,9 @@
 pan -> camera horizontal <br>
 tilt -> camera vertical
 
+* JSON Format für Kommunikation von Car-> App:
+> `{"battery": "<0-100>", "label": labelname}`
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/8635b4ca-41d2-49d8-863a-0e8b62140e37" />
 
 # Teambesprechungen
