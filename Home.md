@@ -13,7 +13,7 @@
 * Rc-Car mit Sensoren, Kamera, Lautsprecher, Motor/Lenkung 
 * JSON Format für Kommunikation von App -> Car:
 > `{"speed": "<-100 - 100>", "steering": "<0 - 100>", "pan": "<-1 | 0 | 1>", "tilt": "<-1 | 0 | 1>", "panSpeed": <0 - 100>, "tiltSpeed": <0 - 100>}` <br><br>
-> `{"drivingMode": "manual" | "semiautomatic" | "automatic"}`
+> One time on mode selection: `{"drivingMode": "manual" | "semiautomatic" | "automatic"}`
 
 pan -> camera horizontal <br>
 tilt -> camera vertical
