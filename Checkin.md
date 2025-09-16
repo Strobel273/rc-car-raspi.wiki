@@ -38,6 +38,10 @@ Anmeldedaten:
 
 ### 4. Projekt starten (RC-Car steuern)
 
+Das Repo auf den Raspi-User klonen:
+
+    git clone git@github.com:Disturbtion273/rc-car-raspi.git
+
 In das Repo navigieren:
 
     cd repos/rc-car-raspi/
@@ -46,17 +50,21 @@ Hole den neusten Stand vom Repository:
 
     git pull
 
+Führe die Setup-Datei aus:
+
+    ./setup.sh
+
+Aktiviere das Python venv:
+
+    source venv/bin/activate
+
 Wechsle in den Projektordner:
 
     cd rc-car-raspi/
 
 Starte das Steuerungs-Skript:
 
-    sudo python3 main.py
-
-Falls beim Start ein Fehler aufgrund fehlender Bibliotheken auftritt, führe folgenden Befehl aus und versuche es erneut:
-
-    sudo python3 setup.py
+    ./run.sh
 
 ## RC-Car App
 
